@@ -1,0 +1,68 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta author="Themesbrand" content="Doc Web India" />
+        <title>{% block title %}{% endblock %}</title>
+        
+        <link rel="shortcut icon" href="{% static 'back/images/favicon.png' %}">
+
+        <link href="{% static 'back/css/bootstrap.min.css' %}" id="bootstrap-style" rel="stylesheet" type="text/css" />
+        <link href="{% static 'back/css/icons.min.css' %}" rel="stylesheet" type="text/css" />
+        <link href="{% static 'back/css/app.min.css' %}" id="app-style" rel="stylesheet" type="text/css" />
+    </head>
+    <body>
+        {% block content %}
+                
+        {% endblock %}
+    
+        <script src="{% static 'back/libs/jquery/jquery.min.js' %}"></script>
+        <script src="{% static 'back/libs/bootstrap/js/bootstrap.bundle.min.js' %}"></script>
+        <script src="{% static 'back/libs/metismenu/metisMenu.min.js' %}"></script>
+        <script src="{% static 'back/libs/simplebar/simplebar.min.js' %}"></script>
+        <script src="{% static 'back/libs/node-waves/waves.min.js' %}"></script>
+        <script src="{% static 'back/js/pages/validation.init.js' %}"></script>
+        <script src="{% static 'back/js/pages/two-step-verification.init.js' %}"></script>
+        <script src="{% static 'back/js/app.js' %}"></script>
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+        <script>
+            {% if messages %}
+                {% for message in messages %}
+                    {% if message.tags == 'success'%}
+                    Swal.fire({
+                        title: "Successfull!",
+                        text: "{{ message|escapejs }}",
+                        icon: "success"
+                    });
+                    {% elif message.tags == 'message' %}
+                    Swal.fire({
+                        title: "Message!",
+                        text: "{{ message|escapejs }}",
+                        icon: "success"
+                    });
+                    {% elif message.tags == 'error' %}
+                    Swal.fire({
+                        title: "Error!",
+                        text: "{{ message|escapejs }}",
+                        icon: "error"
+                    });
+                    {% elif message.tags == 'info' %}
+                    Swal.fire({
+                        title: "Information!",
+                        text: "{{ message|escapejs }}",
+                        icon: "success"
+                    });
+                    {% elif message.tags == 'warning' %}
+                    Swal.fire({
+                        title: "Error!",
+                        text: "{{ message|escapejs }}",
+                        icon: "warning"
+                    });
+                    {% endif %}
+                {% endfor %}
+            {% endif %}
+        </script>
+    </body>
+</html>

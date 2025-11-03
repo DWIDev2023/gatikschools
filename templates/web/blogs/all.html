@@ -1,0 +1,43 @@
+{% extends "layouts/web.html" %}
+{% load static %}
+{% block content %}
+
+    <section class="inner-hero blogging">
+        <div class="hero-content">
+            <div class="container">
+                <div class="row">
+                    <h1>Dive into our world of ideas, inspiration, and innovation.</h1>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="{% url 'Welcome' %}"><i class="fa-solid fa-home"></i> Home</a></li>
+                            <li class="breadcrumb-item active">All Blogs</li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section blogs-section">
+        <div class="container">
+            <h2 data-animation="fadeInUp" class="title animate__animated hidden">Gatik School's ThinkSpace</h2>
+            <div class="row">
+                {% for blog in blogs %}
+                <div class="col-xl-4 col-lg-4 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div data-animation="fadeInUp" class="event-card animate__animated hidden mb-3" data-delay="250">
+                        <a href="{% url 'BlogDetails' blog.slug %}">
+                            <img src="/media/{{ blog.thumbnail_image }}" alt="" title="" width="100%" height="100%">
+                            <div class="event-content">
+                                <p class="event-date"><i class="fa-solid fa-calendar-alt"></i> October 10, 2025</p>
+                                <h3>{{ blog.title }}</h3>
+                                <p class="event-text">{{ blog.short_description }}...</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </section>
+
+{% endblock content %}

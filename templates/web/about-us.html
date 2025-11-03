@@ -1,0 +1,241 @@
+{% extends "layouts/web.html" %}
+{% load static %}
+{% block content %}
+
+    <section class="inner-hero school">
+        <div class="hero-content">
+            <div class="container">
+                <div class="row">
+                    <h1>The Gatik way — where learning inspires purpose, confidence &amp; compassion.</h1>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="{% url 'Welcome' %}"><i class="fa-solid fa-home"></i> Home</a></li>
+                            <li class="breadcrumb-item active">About Us</li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section about-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div class="about-content">
+                        <h2 data-animation="fadeInUp" class="title animate__animated hidden">About <span>Gatik School</span></h2>
+                        <p data-animation="fadeInUp" class="animate__animated hidden">Gatik School is the brainchild of our Founder and CEO, Mr. Gopi Prasad K, influenced by his own journey as a parent in 2016, he envisioned an educational space that drives positive influence enhancing students' potential in their formative years in a joyful, value-driven, and stress-free environment driven by his own journey as a parent.</p>
+                        <p data-animation="fadeInUp" class="animate__animated hidden">Mr Gopi Prasad has over 25 years of experience in managing top undergraduate institutions. In 2018, he, along with his partners, Mr. S.B. Vikram and Mr. Rahul Amin, established Gatik Junior College after years of groundwork. We hope to replicate the success and growth achieved in this venture by expanding our vision now into K-12 education with Gatik School.</p>
+                        <p data-animation="fadeInUp" class="animate__animated hidden">We take pride in our innovative approach, blending life skills and creativity into our academic framework. We believe academic success is not the only criterion needed to excel in life; it's about preparing children for the rapidly transforming world and the challenges in store.</p>
+                        <p data-animation="fadeInUp" class="animate__animated hidden">Gatik School offers students the freedom to explore, learn, and grow, amidst a friendly and open green campus. The peaceful ecosystem helps improve focus and reduces stress, making education effective and enjoyable.</p>
+                    </div>
+                </div>
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div data-animation="fadeInUp" class="about-image animate__animated hidden mt-4">
+                        <img src="{% static 'web/images/abouts-image.png' %}" alt="" title="" width="100%">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section core-values">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-12 col-lg-12 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <h2 data-animation="fadeInUp" class="title animate__animated hidden"><span>Core Values</span> of Gatik School</h2>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-xl-5 col-lg-5 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div data-animation="fadeInUp" class="value-image animate__animated hidden">
+                        <img src="{% static 'web/images/core-values.png' %}" alt="" title="" width="100%">
+                    </div>
+                </div>
+                <div class="col-xl-7 col-lg-7 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div class="value-content">
+                        <div class="value-card">
+                            <div class="row">
+                                <div class="col-xl-2 col-lg-2 col-md-2 cl-xs-6 col-sm-6 mb-3">
+                                    <img data-animation="fadeInLeft" class="animate__animated hidden" src="{% static 'web/images/value1.png' %}" alt="" title="" width="100%">
+                                </div>
+                                <div class="col-xl-8 col-lg-8 col-md-12 cl-xs-12 col-sm-12 mb-3">
+                                    <h3 data-animation="fadeInRight" class="animate__animated hidden">Institution Culture</h3>
+                                    <p data-animation="fadeInRight" class="animate__animated hidden">We promote the values of Discipline, Integrity, Creativity, Innovation & Social Responsibility with passion and dedication.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="hr-line white"></span>
+                        <div class="value-card">
+                            <div class="row">
+                                <div class="col-xl-2 col-lg-2 col-md-2 cl-xs-6 col-sm-6 mb-3">
+                                    <img data-animation="fadeInLeft" class="animate__animated hidden" src="{% static 'web/images/value2.png' %}" alt="" title="" width="100%">
+                                </div>
+                                <div class="col-xl-8 col-lg-8 col-md-12 cl-xs-12 col-sm-12 mb-3">
+                                    <h3 data-animation="fadeInRight" class="animate__animated hidden">Human Connect</h3>
+                                    <p data-animation="fadeInRight" class="animate__animated hidden">We believe that every student is special and unique. Our teachers instruct them by focusing on their individual strengths and abilities instead of a uniform strategy.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="hr-line white"></span>
+                        <div class="value-card">
+                            <div class="row">
+                                <div class="col-xl-2 col-lg-2 col-md-2 cl-xs-6 col-sm-6 mb-3">
+                                    <img data-animation="fadeInLeft" class="animate__animated hidden" src="{% static 'web/images/value3.png' %}" alt="" title="" width="100%">
+                                </div>
+                                <div class="col-xl-8 col-lg-8 col-md-12 cl-xs-12 col-sm-12 mb-3">
+                                    <h3 data-animation="fadeInRight" class="animate__animated hidden">Experiential Learning</h3>
+                                    <p data-animation="fadeInRight" class="animate__animated hidden">We encourage students to make mistakes and learn from them to create an environment that builds confidence and resilience in them.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row text-center mt-3">
+                <div class="col-xl-12 col-lg-12 col-md-12 cl-xs-12 col-sm-12 mb-3">
+                    <p data-animation="fadeInUp" class="bottom-phrase animate__animated hidden">We believe Gatik School is on the right track, despite the distance still to be covered.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section vision-mission">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div class="vision-wrapper">
+                        <h2 data-animation="fadeInUp" class="title animate__animated hidden">Our <span>Vision</span></h2>
+                        <div class="vision-content">
+                            <div class="vision-card mb-3">
+                                <p data-animation="fadeInUp" class="animate__animated hidden">To make the study interesting and engaging for students & leave them with an experience of learning with choice and guidance to achieve their goals.</p>
+                            </div>
+                        </div>
+                        <div class="hr-line"></div>
+                        <h2 data-animation="fadeInUp" class="title animate__animated hidden">Our <span>Mission</span></h2>
+                        <div class="vision-content">
+                            <div class="vision-card mb-3">
+                                <p data-animation="fadeInUp" class="animate__animated hidden">Holistically empower our students by providing alternative education that is stress-free while maintaining the highest standards through our Integrated programs.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div data-animation="fadeInRight" class="vision-image animate__animated hidden">
+                        <img src="{% static 'web/images/vision-mission.png' %}" alt="" title="" width="100%">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section founder-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div class="founder-image one">
+                        <img src="{% static 'web/images/gopi-prasad-kodali.png' %}" alt="" title="" width="100%">
+                    </div>
+                    <div class="founder-info">
+                        <h2 data-animation="fadeInLeft" class="animate__animated hidden">Mr. Gopi Prasad Kodali</h2>
+                        <h3 data-animation="fadeInLeft" class="animate__animated hidden">Founder, CEO</h3>
+                        <p data-animation="fadeInLeft" class="animate__animated hidden">An entrepreneur driven by the vision of providing quality education, Gopi Prasad has constantly focused on uniting the gap between industry expectations and classroom learning. His solid discipline, ability and work ethic to accomplish ideas form the basis of his success.</p>
+                        <p data-animation="fadeInLeft" class="animate__animated hidden">He transformed his passion into creating a leading educational institution, selecting a non-traditional method about two decades ago, launching initiatives in advance. He goes on to structure learning experiences that instil values in students and well-established skills, educating them for long-term success with an unwavering commitment to innovation.</p>
+                        <p data-animation="fadeInLeft" class="animate__animated hidden">His attempts have consistently raised standards in research, academics, systemic growth and infrastructure, opening the way for future-ready and highly skilled professionals.</p>
+                    </div>
+                </div>
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div class="founder-image two">
+                        <img src="{% static 'web/images/sb-vikram.png' %}" alt="" title="" width="100%">
+                    </div>
+                    <div class="founder-info">
+                        <h2 data-animation="fadeInRight" class="animate__animated hidden">Mr. S. B. Vikram</h2>
+                        <h3 data-animation="fadeInRight" class="animate__animated hidden">Co-Founder Director</h3>
+                        <p data-animation="fadeInRight" class="animate__animated hidden">Mr. S. B. Vikram, an MBA graduate with a Master's degree in Psychology and Human Resources, has 25+ years of diverse experience in the retail and hospitality sectors. He has contributed to famous hotel chains, including Ramada, Holiday Inn, The Leela Kempinski, and Radisson Hotels & Resorts, as well as top retail industries like Reliance Retail, Pantaloons, Big Bazaar, Central, eZone and Home Town.</p>
+                        <p data-animation="fadeInRight" class="animate__animated hidden">Mr. Vikram holds multiple diplomas in Hotel Management and Training (ISTD), and his love for theatre and drama adds a creative dimension to his across-the-board skill set. He is a certified yoga teacher, student counsellor and trainer, apart from his professional and academic accomplishments. He strongly believes in developing meaningful relationships and making lives through guidance, personal growth and learning.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section why-section">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-xl-3 col-lg-3 col-md-12 col-xs-12 col-sm-12 mb-3"></div>
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <h2>Why Choose Gatik School</h2>
+                    <p>At Gatik, holistic education goes beyond textbooks to foster every prospect of a child's development emotionally, intellectually, socially, and physically. With integrated programs, sustainability projects and activity-based learning, students engage in significant experiences that create creativity, critical thinking and confidence.</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-xl-3 col-lg-3 col-md-6 col-xs-12 col-sm-12 mb-3">
+                    <div class="why-card">
+                        <div class="card-content">
+                            <h3 data-animation="fadeInLeft" class="animate__animated hidden">Learning Environment</h3>
+                            <p data-animation="fadeInLeft" class="animate__animated hidden">The learning framework at Gatik School is planned to deliver creativity, collaboration and curiosity. With large classrooms, green outdoor areas and spacious activity zones, students go through education that is engaging and interactive.</p>
+                        </div>
+                        <div data-animation="fadeInLeft" class="icon animate__animated hidden">
+                            <i class="fa-solid fa-chalkboard-user"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-lg-3 col-md-6 col-xs-12 col-sm-12 mb-3">
+                    <div class="why-card">
+                        <div class="card-content">
+                            <h3 data-animation="fadeInUp" class="animate__animated hidden">Centres for Excellence</h3>
+                            <p data-animation="fadeInUp" class="animate__animated hidden">Our centres for excellence offer children opportunities to excel & explore in academics, sports, innovation and arts at Gatik School. These devoted spaces are enabled with expert guidance and modern facilities to develop creativity, collaboration and curiosity.</p>
+                        </div>
+                        <div data-animation="fadeInUp" class="icon animate__animated hidden">
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-lg-3 col-md-6 col-xs-12 col-sm-12 mb-3">
+                    <div class="why-card">
+                        <div class="card-content">
+                            <h3 data-animation="fadeInUp" class="animate__animated hidden">Sport & Games</h3>
+                            <p data-animation="fadeInUp" class="animate__animated hidden">Games & sports are an inbuilt part of holistic education, nurturing discipline, teamwork, and physical fitness at Gatik School. The large playgrounds and the modern sports facilities offer choices for children to engage in a broad scope of outdoor and indoor games.</p>
+                        </div>
+                        <div data-animation="fadeInUp" class="icon animate__animated hidden">
+                            <i class="fa-regular fa-futbol"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-lg-3 col-md-6 col-xs-12 col-sm-12 mb-3">
+                    <div class="why-card">
+                        <div class="card-content">
+                            <h3 data-animation="fadeInRight" class="animate__animated hidden">Performing Arts</h3>
+                            <p data-animation="fadeInRight" class="animate__animated hidden">The performing arts are a substantial part of education, offering children an environment to build confidence, talents & creativity. Children can also learn the values of collaboration, self-expression and discipline via dance, music, theatre and drama.</p>
+                        </div>
+                        <div data-animation="fadeInRight" class="icon animate__animated hidden">
+                            <i class="fa-solid fa-award"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section cta-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12">
+                    <div data-animation="fadeInLeft" class="cta-image animate__animated hidden">
+                        <img src="{% static 'web/images/cta-image.png' %}" alt="" title="" width="100%">
+                    </div>
+                </div>
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12">
+                    <div class="cta-content">
+                        <h2 data-animation="fadeInUp" class="animate__animated hidden">Admissions Open For 2026-27</h2>
+                        <a href="{% url 'InquiryForm' %}" data-animation="fadeInUp" class="btn btn-cta animate__animated hidden">Inquire Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+{% endblock content %}

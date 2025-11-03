@@ -1,0 +1,80 @@
+{% extends "layouts/admin.html" %}
+{% load static %}
+{% block title %}Gatik School | Write New Blog{% endblock %}
+{% block content %}
+
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="page-title-box d-sm-flex align-items-center justify-content-between">
+                                    <h4 class="mb-sm-0 font-size-18">Write New Blog</h4>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="card">
+                                    <div class="card-body">
+                                        <div class="card">
+                                            <div class="card-body">
+                                                <form method="POST" action="{% url 'ManagerWriteBlog' %}" enctype="multipart/form-data">
+                                                    {% csrf_token %}
+                                                    <div class="row">
+                                                        <div class="col-xl-9 col-lg-9 col-md-12 col-xs-12 col-sm-12 mb-3">
+                                                            <div class="mb-3">
+                                                                <label for="title" class="form-label">Blog Title</label>
+                                                                <input type="text" class="form-control" placeholder="Write Blog Title" id="title" name="title" required>
+                                                            </div>
+                                                            <div class="uploader mb-3">
+                                                                <label for="image" class="form-label">Featured Image</label>
+                                                                <input type="file" class="dropify" id="fimage" name="fimage" required>
+                                                            </div>
+                                                            <div class="uploader mb-3">
+                                                                <label for="image" class="form-label">Thumbnail Image</label>
+                                                                <input type="file" class="dropify" id="timage" name="timage" required>
+                                                            </div>
+                                                            <div class="mb-3">
+                                                                <label for="shortdesc" class="form-label">Short Description</label>
+                                                                <textarea type="text" class="form-control" id="shortdesc" name="shortdesc" rows="5" placeholder="Write Short Description Here" required></textarea>
+                                                            </div>
+                                                            <div class="mb-3">
+                                                                <label for="blogbody" class="form-label">Write Your Blog</label>
+                                                                <textarea type="text" class="form-control" id="blogbody" name="blogbody" rows="25" placeholder="Write Your Blog Here" required></textarea>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-xl-3 col-lg-3 col-md-12 col-xs-12 col-sm-12 mb-3">
+                                                            <div class="mb-3">
+                                                                <label for="metatitle" class="form-label">Meta Title</label>
+                                                                <textarea type="text" class="form-control" id="metatitle" name="metatitle" rows="5" placeholder="Write Meta Title Here" required></textarea>
+                                                            </div>
+                                                            <div class="mb-3">
+                                                                <label for="metakeys" class="form-label">Meta Keywords</label>
+                                                                <textarea type="text" class="form-control" id="metakeys" name="metakeys" rows="7" placeholder="Write Meta Keywords Here" required></textarea>
+                                                            </div>
+                                                            <div class="mb-3">
+                                                                <label for="metadesc" class="form-label">Meta Description</label>
+                                                                <textarea type="text" class="form-control" id="metadesc" name="metadesc" rows="7" placeholder="Write Meta Description Here" required></textarea>
+                                                            </div>
+                                                            <div class="mb-3">
+                                                                <label for="pstatus" class="form-label">Status</label>
+                                                                <select class="form-control form-select" id="pstatus" name="status" required>
+                                                                    <option value="" hidden>-- Select Blog Status --</option>
+                                                                    <option value="Drafted">Drafted</option>
+                                                                    <option value="Published">Published</option>
+                                                                    <option value="Deleted">Deleted</option>
+                                                                </select>
+                                                            </div>
+                                                            <div class="d-flex flex-wrap gap-2">
+                                                                <button type="submit" class="btn btn-primary waves-effect waves-light">Save Details</button>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </form>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+{% endblock content %}

@@ -1,0 +1,176 @@
+{% extends "layouts/web.html" %}
+{% load static %}
+{% block content %}
+
+    <section class="inner-hero learning3">
+        <div class="hero-content">
+            <div class="container">
+                <div class="row">
+                    <h1>Building Thinkers. Dreamers. Doers.</h1>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="{% url 'Welcome' %}"><i class="fa-solid fa-home"></i> Home</a></li>
+                            <li class="breadcrumb-item active">Learning at Gatik</li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section about-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div class="about-content">
+                        <h2 data-animation="fadeInUp" class="title animate__animated hidden">Learning at <span>Gatik School</span></h2>
+                        <p data-animation="fadeInUp" class="animate__animated hidden">Students discover their own strengths, design their pathway based on their passions through our blended learning programme, a combination of a competency-based approach in academics and experiential learning.</p>
+                        <p data-animation="fadeInUp" class="animate__animated hidden">Students will be able to choose electives, aligned to their interests, with a skill-based focus on coding, financial literacy and public speaking.</p>
+                        <p data-animation="fadeInUp" class="animate__animated hidden">Learning at Gatik is stress-free and happy, with an emphasis on skills developed through community integration, service, empathy, and engagement with local communities.</p>
+                        <a href="{% url 'Admissions' %}" data-animation="fadeInUp" class="btn btn-contact animate__animated hidden mt-4">Inquire Now <img class="pb-1" src="{% static 'web/images/list-point.png' %}" alt="" title="" width="20"></a>
+                    </div>
+                </div>
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div data-animation="fadeInUp" class="about-image animate__animated hidden">
+                        <img src="{% static 'web/images/about-image.png' %}" alt="" title="" width="100%">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section intro-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div class="row">
+                        <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                            <div class="intro-image one">
+                                <img src="{% static 'web/images/intro3.jpg' %}" alt="" title="" width="100%">
+                            </div>
+                        </div>
+                        <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                            <div class="intro-image two">
+                                <img src="{% static 'web/images/intro4.jpg' %}" alt="" title="" width="100%">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div class="intro-content">
+                        <h2 data-animation="fadeInUp" class="title animate__animated hidden">Our <span>Philoshophy</span></h2>
+                        <p data-animation="fadeInUp" class="animate__animated hidden">Preparing students to face life's challenges and succeed by discovering their inner potential and finding the right career path in the process. Have an enjoyable learning/growing experience where passion helps determine their profession.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section method-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-12 col-lg-12 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <h2 class="title"><span>Methodology</span> of Education</h2>
+                    <p>The methodology of education at Gatik School is designed to ensure every student not only excels in academics but also develops character traits and skills for life.</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-xl-12 col-lg-12 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div class="method-wrapper">
+                        <div data-animation="fadeInUp" class="animate__animated hidden">
+                            <div class="row">
+                                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 custom-xs-order-1 mb-3">
+                                    <h3>Approach &amp; Learning Design</h3>
+                                    <p>At Gatik, we take great joy in designing a curriculum crafted to foster curiosity, creativity and critical thinking in compliance with NEP 2020. We bring together a structured CBSE framework that supports competency-based learning along with experiential models that enhance student engagement.</p>
+                                    <p>Technology and digital tools are blended into the curriculum. Students are taught about innovation, social responsibility, integrity and discipline in every subject are lived through daily practice. We have STEM labs to technical workshops, to art studios to make learning joyful and an integral part of the curriculum.</p>
+                                    <p>Hands-on labs and skill studios extend learning beyond the traditional boundaries. The Centres of Excellence help students to not only optimise their potential but also personalise their journey, ensuring each child truly follows the path and not the crowd.</p>
+                                </div>
+                                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 custom-xs-order-2 mb-3">
+                                    <div class="method-image one">
+                                        <img src="{% static 'web/images/approach-learning.jpg' %}" alt="" title="" width="100%">
+                                    </div>
+                                </div>
+                            </div>
+                            <span class="hr-line mb-5"></span>
+                        </div>
+                        <div data-animation="fadeInUp" class="animate__animated hidden">
+                            <div class="row">
+                                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 custom-xs-order-2 mb-3">
+                                    <div class="method-image two">
+                                        <img src="{% static 'web/images/child-development.jpg' %}" alt="" title="" width="100%">
+                                    </div>
+                                </div>
+                                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 custom-xs-order-1 mb-3">
+                                    <h3>Learning Spaces &amp; Whole-Child Development</h3>
+                                    <p>The campus is a modern ecosystem of community learning. Utmost care has gone into making the space safe and child-friendly.</p>
+                                    <p>Classrooms are technology-enabled, collaborative spaces for creative studios and for hands-on practice, like music and instrument rooms, visual arts, pottery, home economics, and maker space, which are seamlessly woven into the design to support student engagement.</p>
+                                    <p>Different labs for languages, maths, and science are created for explorative and competency-based learning.</p>
+                                </div>
+                            </div>
+                            <span class="hr-line mb-5"></span>
+                        </div>
+                        <div data-animation="fadeInUp" class="animate__animated hidden">
+                            <div class="row">
+                                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 custom-xs-order-1 mb-3">
+                                    <h3>Assessment as a Journey of Growth</h3>
+                                    <p>Evaluation at Gatik is considered not just a measure of performance but a continuous journey of development. Children are assessed through a mix of reflective exercises, formative assessments, projects, alongside rigorous end-of-term exams and exhibitions.</p>
+                                    <p><b>Formative Assessment: </b>To test higher-order skills like critical thinking, conceptual clarity and analysis skills.</p>
+                                    <p><b>Ongoing: </b>Conduct 3 formative assessments per unit,</p>
+                                    <ul class="list-unstyled px-3 mb-3">
+                                        <li><img class="pb-1" src="{% static 'web/images/list-point.png' %}" alt="" title="" width="20"> One informal graded assessment during the ongoing unit. (e.g.quiz projects, experiments, presentations, and long writes, performance)</li>
+                                        <li><img class="pb-1" src="{% static 'web/images/list-point.png' %}" alt="" title="" width="20"> One formal graded formative assessment at the end of each unit. ( e.g., Analysis, reflective writing, peer reviews, short writes, speech, etc.)</li>
+                                        <li><img class="pb-1" src="{% static 'web/images/list-point.png' %}" alt="" title="" width="20"> Teachers should conduct at least one more informal assessment at the start of the unit to check the understanding and level of the students.</li>
+                                    </ul>
+                                    <p><b>End-of-term Exams: </b>Two end-of-term exams in a year.</p>
+                                    <p><b>Feedback: </b>Individualised feedback, along with next steps for improvement for each student, for formative assessment and end-of-term exams.</p>
+                                    <p>At Gatik, we believe the sports education, Centres of Excellence and service initiatives enable students to develop holistically, intellectually, physically, emotionally and ethically.</p>
+                                </div>
+                                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 custom-xs-order-2 mb-3">
+                                    <div class="method-image three">
+                                        <img src="{% static 'web/images/assessment.jpg' %}" alt="" title="" width="100%">
+                                    </div>
+                                </div>
+                            </div>
+                            <span class="hr-line mb-5"></span>
+                        </div>
+                        <div data-animation="fadeInUp" class="animate__animated hidden">
+                            <div class="row">
+                                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 custom-xs-order-2 mb-3">
+                                    <div class="method-image four">
+                                        <img src="{% static 'web/images/community.jpg' %}" alt="" title="" width="100%">
+                                    </div>
+                                </div>
+                                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 custom-xs-order-1 mb-3">
+                                    <h3>Mentors, Learners and Community Partnership</h3>
+                                    <p><b>Students as Pathfinders: </b>Every child is a potential player in their own education journey. Having options in reflection, responsibility for outcomes and electives, they are recommended to lead with curiosity, purpose and independence.</p>
+                                    <p><b>Teachers as Mentors: </b>Teachers at Gatik are mentors, facilitators and are more than instructors. They integrate subject expertise with the skills of training, assuring that classrooms balance structure and creativity. Through moulding integrity, equity and inclusivity, they assist children to study not what they think, but how they think.</p>
+                                    <p><b>Community as Partners: </b>Parents, community members and professionals are inherent, providing real-world views and taking part in student showcases, assuring that learning stays connected and relevant.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section cta-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12">
+                    <div data-animation="fadeInLeft" class="cta-image animate__animated hidden">
+                        <img src="{% static 'web/images/cta-image.png' %}" alt="" title="" width="100%">
+                    </div>
+                </div>
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12">
+                    <div class="cta-content">
+                        <h2 data-animation="fadeInUp" class="animate__animated hidden">Admissions Open For 2026-27</h2>
+                        <a href="{% url 'InquiryForm' %}" data-animation="fadeInUp" class="btn btn-cta animate__animated hidden">Inquire Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+{% endblock content %}

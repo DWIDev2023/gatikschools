@@ -1,0 +1,296 @@
+{% extends "layouts/web.html" %}
+{% load static %}
+{% block content %}
+
+    <section class="hero-section">
+        <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <picture>
+                        <source srcset="{% static 'web/images/banners/mobbanner1.jpg' %}" type="image/png"  media="(max-width: 600px)"> 
+                        <img src="{% static 'web/images/banners/banner1.jpg' %}" height="100%" width="100%" data-src="./images/banners/banner1.jpg" loading="lazy" alt="Best School in Hyderabad" title="Best School in Hyderabad" class="w-100">
+                    </picture>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section intro-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div class="row">
+                        <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                            <div class="intro-image one">
+                                <img src="{% static 'web/images/intro1.jpg' %}" alt="" title="" width="100%">
+                            </div>
+                            <div class="row">
+                                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3"></div>
+                                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                                    <div class="intro-box">
+                                        <img src="{% static 'web/images/favicon-white.png' %}" alt="" title="" width="100%">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                            <div class="intro-image two">
+                                <img src="{% static 'web/images/intro2.jpg' %}" alt="" title="" width="100%">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div class="intro-content">
+                        <h1 data-animation="fadeInUp" class="animate__animated hidden">Gatik School<br/>The Best CBSE School in Kompally</h1>
+                        <div data-animation="fadeInUp" class="title animate__animated hidden">Discover <span>Yourself</span></div>
+                        <p data-animation="fadeInUp" class="animate__animated hidden">At Gatik School, we see every child as a world of potential waiting to unfold. With our holistic approach to teaching, we nurture talent, celebrate individuality & develop inquisitive minds.  We encourage students to welcome new ideas & grow into confident, independent thinkers. Whether it is arts, science, sports, or technology, every experience here is designed to inspire & ignite curiosity in every pupil. With a culture that values discipline, innovation & social responsibility, students at Gatik develop confidence, empathy & a passion for learning.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section programs-section">
+        <div class="container">
+            <h2 data-animation="fadeInUp" class="title animate__animated hidden"><span>Programs</span> We Are Offering</h2>
+            <div class="row">
+                <div class="col-xl-3 col-lg-3 col-md-6 col-xs-12 col-sm-12 mb-3">
+                    <a href="{% url 'Foundational' %}" data-animation="fadeInLeft" class="program-card inner animate__animated hidden" data-delay="250">
+                        <div class="program-card text-center one">
+                            <div class="program-image">
+                                <div class="image-wrapper">
+                                    <img src="{% static 'web/images/one.png' %}" alt="" title="">
+                                </div>
+                            </div>
+                            <h3 class="mt-3">Foundational<br/>Program</h3>
+                            <p>Know More <i class="fa-solid fa-long-arrow-right"></i></p>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-xl-3 col-lg-3 col-md-6 col-xs-12 col-sm-12 mb-3">
+                    <a href="{% url 'Preparatory' %}" data-animation="fadeInUp" class="program-card inner animate__animated hidden" data-delay="500">
+                        <div class="program-card text-center two">
+                            <div class="program-image">
+                                <div class="image-wrapper">
+                                    <img src="{% static 'web/images/two.png' %}" alt="" title="">
+                                </div>
+                            </div>
+                            <h3 class="mt-3">Preparatory<br/>Program</h3>
+                            <p>Know More <i class="fa-solid fa-long-arrow-right"></i></p>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-xl-3 col-lg-3 col-md-6 col-xs-12 col-sm-12 mb-3">
+                    <a href="{% url 'MiddleSchool' %}" data-animation="fadeInUp" class="program-card inner animate__animated hidden" data-delay="750">
+                        <div class="program-card text-center three">
+                            <div class="program-image">
+                                <div class="image-wrapper">
+                                    <img src="{% static 'web/images/three.png' %}" alt="" title="">
+                                </div>
+                            </div>
+                            <h3 class="mt-3">Middle School<br/>Program</h3>
+                            <p>Know More <i class="fa-solid fa-long-arrow-right"></i></p>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-xl-3 col-lg-3 col-md-6 col-xs-12 col-sm-12 mb-3">
+                    <a href="{% url 'SecondarySchool' %}" data-animation="fadeInRight" class="program-card outer animate__animated hidden" data-delay="1000">
+                        <div class="program-card text-center four">
+                            <div class="program-image">
+                                <div class="image-wrapper">
+                                    <img src="{% static 'web/images/four.png' %}" alt="" title="">
+                                </div>
+                            </div>
+                            <h3 class="mt-3">Secondary School<br/>Program</h3>
+                            <p>Know More <i class="fa-solid fa-long-arrow-right"></i></p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section beyond-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-3 col-lg-3 col-md-6 col-xs-12 col-sm-12 mb-3">
+                    <div data-animation="fadeInUp" class="beyond-card animate__animated hidden" data-delay="250">
+                        <div class="beyond-content pt-4">
+                            <h2 class="title">Education at Gatik is a journey of exploration.</h2>
+                            <p>Students explore ideas through clubs, events, outdoor learning, and real-world projects — discovering their strengths, passions, and purpose along the way.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-lg-3 col-md-6 col-xs-12 col-sm-12 mb-3">
+                    <a>
+                        <div data-animation="fadeInUp" class="beyond-card animate__animated hidden" data-delay="250">
+                            <div class="beyond-image mb-4">
+                                <img src="{% static 'web/images/music.jpg' %}" alt="" title="" width="100%">
+                            </div>
+                            <div class="beyond-content">
+                                <h3>Music</h3>
+                                <p>Builds Imagination & Intellectual Curiosity</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-xl-3 col-lg-3 col-md-6 col-xs-12 col-sm-12 mb-3">
+                    <a>
+                        <div data-animation="fadeInUp" class="beyond-card animate__animated hidden" data-delay="500">
+                            <div class="beyond-image mb-4">
+                                <img src="{% static 'web/images/drama.jpg' %}" alt="" title="" width="100%">
+                            </div>
+                            <div class="beyond-content">
+                                <h3>Drama</h3>
+                                <p>Builds creativity in problem solving</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-xl-3 col-lg-3 col-md-6 col-xs-12 col-sm-12 mb-3">
+                    <a>
+                        <div data-animation="fadeInUp" class="beyond-card animate__animated hidden" data-delay="750">
+                            <div class="beyond-image mb-4">
+                                <img src="{% static 'web/images/debate.jpg' %}" alt="" title="" width="100%">
+                            </div>
+                            <div class="beyond-content">
+                                <h3>Debates / Oratory Skills</h3>
+                                <p>Builds self-esteem, self-confidence and assertiveness</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section testimonials-section d-none">
+        <div class="container">
+            <h2 data-animation="fadeInUp" class="title animate__animated hidden">Voices of <span>Trust</span></h2>
+            <div class="row">
+                <div class="col-xl-4 col-lg-4 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div data-animation="fadeInUp" class="testimony-card animate__animated hidden">
+                        <h3>Priya &amp; Rajesh Kumar<br/><span>Parents of Aarav</span></h3>
+                        <p><sup><i class="fa-solid fa-quote-left fa-2x"></i></sup> Our elder son studied at Gatik Junior College, and the results spoke for themselves — not just in marks, but in his maturity, communication, and clarity of thought. When we heard about Gatik School, we didn't even think twice. Once you've seen what Gatik can do for a teenager, you can only imagine what it can do for a child starting early.</p>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-lg-4 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div data-animation="fadeInUp" class="testimony-card animate__animated hidden">
+                        <h3>Anjali &amp; Vikram Sharma<br/><span>Parents of Meera</span></h3>
+                        <p><sup><i class="fa-solid fa-quote-left fa-2x"></i></sup> When my daughter joined Gatik Junior College, I remember thinking — I wish she had this kind of school life right from childhood! The environment, the mentorship, the curiosity-driven learning — it's everything we wanted for her younger brother. So this time, we're not missing the chance. Gatik School is exactly what today's kids deserve from the start.</p>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-lg-4 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div data-animation="fadeInUp" class="testimony-card animate__animated hidden">
+                        <h3>Sunita &amp; Arvind Patel<br/><span>Parents of Rohan</span></h3>
+                        <p><sup><i class="fa-solid fa-quote-left fa-2x"></i></sup> What impressed me most about Gatik Junior College was how it teaches students to think independently — to analyze, question, and apply. That's why we're thrilled about Gatik School. It's not just another school; it's a place that builds thinkers. Our younger one will grow up learning why — not just what.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section why-section">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-xl-3 col-lg-3 col-md-12 col-xs-12 col-sm-12 mb-3"></div>
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <h2>Why Choose Gatik School</h2>
+                    <p>At Gatik, holistic education goes beyond textbooks to foster every prospect of a child's development emotionally, intellectually, socially, and physically. With integrated programs, sustainability projects and activity-based learning, students engage in significant experiences that create creativity, critical thinking and confidence.</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-xl-3 col-lg-3 col-md-6 col-xs-12 col-sm-12 mb-3">
+                    <div class="why-card">
+                        <div class="card-content">
+                            <h3 data-animation="fadeInLeft" class="animate__animated hidden">Learning Environment</h3>
+                            <p data-animation="fadeInLeft" class="animate__animated hidden">The learning framework at Gatik School is planned to deliver creativity, collaboration and curiosity. With large classrooms, green outdoor areas and spacious activity zones, students go through education that is engaging and interactive.</p>
+                        </div>
+                        <div data-animation="fadeInLeft" class="icon animate__animated hidden">
+                            <i class="fa-solid fa-chalkboard-user"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-lg-3 col-md-6 col-xs-12 col-sm-12 mb-3">
+                    <div class="why-card">
+                        <div class="card-content">
+                            <h3 data-animation="fadeInUp" class="animate__animated hidden">Centres for Excellence</h3>
+                            <p data-animation="fadeInUp" class="animate__animated hidden">Our centres for excellence offer children opportunities to excel & explore in academics, sports, innovation and arts at Gatik School. These devoted spaces are enabled with expert guidance and modern facilities to develop creativity, collaboration and curiosity.</p>
+                        </div>
+                        <div data-animation="fadeInUp" class="icon animate__animated hidden">
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-lg-3 col-md-6 col-xs-12 col-sm-12 mb-3">
+                    <div class="why-card">
+                        <div class="card-content">
+                            <h3 data-animation="fadeInUp" class="animate__animated hidden">Sport & Games</h3>
+                            <p data-animation="fadeInUp" class="animate__animated hidden">Games & sports are an inbuilt part of holistic education, nurturing discipline, teamwork, and physical fitness at Gatik School. The large playgrounds and the modern sports facilities offer choices for children to engage in a broad scope of outdoor and indoor games.</p>
+                        </div>
+                        <div data-animation="fadeInUp" class="icon animate__animated hidden">
+                            <i class="fa-regular fa-futbol"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-lg-3 col-md-6 col-xs-12 col-sm-12 mb-3">
+                    <div class="why-card">
+                        <div class="card-content">
+                            <h3 data-animation="fadeInRight" class="animate__animated hidden">Performing Arts</h3>
+                            <p data-animation="fadeInRight" class="animate__animated hidden">The performing arts are a substantial part of education, offering children an environment to build confidence, talents & creativity. Children can also learn the values of collaboration, self-expression and discipline via dance, music, theatre and drama.</p>
+                        </div>
+                        <div data-animation="fadeInRight" class="icon animate__animated hidden">
+                            <i class="fa-solid fa-award"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section cta-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12">
+                    <div data-animation="fadeInLeft" class="cta-image animate__animated hidden">
+                        <img src="{% static 'web/images/cta-image.png' %}" alt="" title="" width="100%">
+                    </div>
+                </div>
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12">
+                    <div class="cta-content">
+                        <h2 data-animation="fadeInUp" class="animate__animated hidden">Admissions Open For 2026-27</h2>
+                        <a href="{% url 'InquiryForm' %}" data-animation="fadeInUp" class="btn btn-cta animate__animated hidden">Inquire Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section blogs-section">
+        <div class="container">
+            <h2 data-animation="fadeInUp" class="title animate__animated hidden">Gatik School's ThinkSpace</h2>
+            <div class="row">
+                {% for blog in blogs %}
+                <div class="col-xl-4 col-lg-4 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div data-animation="fadeInUp" class="event-card animate__animated hidden mb-3" data-delay="250">
+                        <a href="{% url 'BlogDetails' blog.slug %}">
+                            <img src="/media/{{ blog.thumbnail_image }}" alt="" title="" width="100%" height="100%">
+                            <div class="event-content">
+                                <p class="event-date"><i class="fa-solid fa-calendar-alt"></i> October 10, 2025</p>
+                                <h3>{{ blog.title }}</h3>
+                                <p class="event-text">{{ blog.short_description }}...</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            <div class="text-center mt-4">
+                <a href="{% url 'AllBlogs' %}" data-animation="fadeInUp" class="more-link animate__animated hidden">Read all blogs <i class="fa-solid fa-angle-double-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+{% endblock content %}

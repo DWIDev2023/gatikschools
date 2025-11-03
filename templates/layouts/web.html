@@ -1,0 +1,230 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="{{ description }}">
+    <meta name="keywords" content="{{ keywords }}">
+    <meta name="author" content="Doc Web India">
+    <title>{{ title }}</title>
+
+    <!-- Facebook Meta Tags -->
+    <meta property="og:url" content="{{ request.build_absolute_uri }}" />
+    <meta property="og:site_name" content="Gatik School" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="{{ title }}" />
+    <meta property="og:description" content="{{ description }}" />
+    <meta property="og:image" content="{% static 'images/logo.png' %}" />
+    
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="twitter:domain" content="" />
+    <meta property="twitter:url" content="{{ request.build_absolute_uri }}" />
+    <meta name="twitter:title" content="{{ title }}" />
+    <meta name="twitter:description" content="{{ description }}" />
+    <meta name="twitter:image" content="{% static 'images/logo.png' %}" />
+
+    <link rel="canonical" href="{{ request.build_absolute_uri }}"/>
+    <link rel="shortcut icon" href="{% static 'images/favicon.png' %}">
+    <link rel="apple-touch-icon" href="{% static 'images/favicon.png' %}">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" integrity="sha512-c42qTSw/wPZ3/5LBzD+Bw5f7bSF2oxou6wEb+I/lqeaKV5FDIfMvvRp772y4jcJLKuGUOpbJMdg/BTl50fJYAw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="{% static 'web/css/ace-responsive-menu.css' %}" rel="stylesheet">
+    <link href="{% static 'web/css/styles.css' %}" rel="stylesheet">
+</head>
+<body>
+    <header class="header-section">
+        <div class="main-menu shadow">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-2 col-lg-2 col-md-2 col-xs-12 col-sm-12">
+                        <div class="logo-link">
+                            <a href="{% url 'Welcome' %}" title="Gatik School Hyderabad">
+                                <img src="{% static 'web/images/logo.png' %}" class="logo" alt="Gatik School Hyderabad" title="Gatik School Hyderabad" loading="lazy">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-xl-10 col-lg-10 col-md-10 col-xs-12 col-sm-12">
+                        <nav>
+                            <div class="menu-toggle invisible">
+                                <button type="button" id="menu-btn" aria-label="toggle-bars">
+                                    <span class="icon-bar"></span>
+                                    <span class="icon-bar"></span>
+                                    <span class="icon-bar"></span>
+                                </button>
+                            </div>
+                            <ul id="respMenu" class="ace-responsive-menu" data-menu-style="">
+                                <li>
+                                    <a href=""><span class="title">Gatik School </span><span class="arrow"></span></a>
+                                    <ul class="sub-menu slide">
+                                        <li><a href="{% url 'AboutUs' %}"><span class="title">About Us</a></li>
+                                        <li><a href="{% url 'Gallery' %}"><span class="title">Gallery</a></li>
+                                        <li><a href="{% url 'AllBlogs' %}"><span class="title">Blogs</a></li>
+                                        <li><a href="{% url 'Careers' %}"><span class="title">Careers</a></li>
+                                        <li><a href="{% url 'ContactUs' %}"><span class="title">Contact Us</a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href=""><span class="title">Learning at Gatik </span><span class="arrow"></span></a>
+                                    <ul class="sub-menu slide">
+                                        <li>
+                                            <a href=""><span class="title">Programs <span class="arrow"></span></a>
+                                            <ul class="sub-menu slide">
+                                                <li><a href="{% url 'Foundational' %}"><span class="title">Foundational Program</a></li>
+                                                <li><a href="{% url 'Preparatory' %}"><span class="title">Preparatory Program</a></li>
+                                                <li><a href="{% url 'MiddleSchool' %}"><span class="title">Middle School Program</a></li>
+                                                <li><a href="{% url 'SecondarySchool' %}"><span class="title">Secondary School Program</a></li>
+                                            </ul>
+                                        </li>
+                                        <li><a href="{% url 'EducationMethodology' %}"><span class="title">Methodology of Education</a></li>
+                                        <li><a href="{% url 'HolisticLearningAtGatik' %}"><span class="title">Holistic Learning at Gatik</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="{% url 'WhyGatikSchool' %}"><span class="title">Why Gatik School</span></a></li>
+                                <li><a href="{% url 'Admissions' %}"><span class="title">Admissions</span></a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    {% block content %}
+                
+    {% endblock %}
+
+    <footer class="core-section footer-section">
+        <div class="footer-top pb-30">
+            <div class="container">
+                <span class="hr-line"></span>
+                <div class="row justify-content-between">
+                    <div class="col-xl-3 col-lg-3 col-sm-6">
+                        <div class="footer-widget">
+                            <div class="f-widget-title">
+                                <h2 data-animation="fadeInUp" class="animate__animated hidden">About Us.</h2>
+                            </div>
+                            <div class="f-contact">
+                                <p data-animation="fadeInUp" class="animate__animated hidden">Gatik School is a progressive CBSE school in Kompally, Hyderabad, Telangana. It is a co-educational day school located on a 3-acre campus, planned to elevate the holistic development and academic supremacy of children.</p>
+                            </div>
+                            <div data-animation="fadeInUp" class="footer-social animate__animated hidden">
+                                <a href="#" target="_blank" rel="noopener noreferrer" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" target="_blank" rel="noopener noreferrer" title="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="#" target="_blank" rel="noopener noreferrer" title="YouTube"><i class="fab fa-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-2 col-lg-2 col-sm-6">
+                        <div class="footer-widget">
+                            <div class="f-widget-title">
+                                <h2 data-animation="fadeInUp" class="animate__animated hidden">@Gatik.</h2>
+                            </div>
+                            <div class="footer-link one">
+                                <ul class="list-unstyled">
+                                    <li data-animation="fadeInUp" class="animate__animated hidden"><a href="{% url 'AboutUs' %}">About Us</a></li>
+                                    <li data-animation="fadeInUp" class="animate__animated hidden"><a href="{% url 'WhyGatikSchool' %}">Why Gatik School</a></li>
+                                    <li data-animation="fadeInUp" class="animate__animated hidden"><a href="{% url 'LearningAtGatik' %}">Learning at Gatik</a></li>
+                                    <li data-animation="fadeInUp" class="animate__animated hidden"><a href="{% url 'Careers' %}">Careers</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-2 col-lg-2 col-sm-6">
+                        <div class="footer-widget">
+                            <div class="f-widget-title">
+                                <h2 data-animation="fadeInUp" class="animate__animated hidden">Explore.</h2>
+                            </div>
+                            <div class="footer-link one">
+                                <ul class="list-unstyled">
+                                    <li data-animation="fadeInUp" class="animate__animated hidden"><a href="{% url 'AllBlogs' %}">Blogs</a></li>
+                                    <li data-animation="fadeInUp" class="animate__animated hidden"><a href="{% url 'ContactUs' %}">Contact Us</a></li>
+                                    <li data-animation="fadeInUp" class="animate__animated hidden"><a href="{% url 'InquiryForm' %}">Inquiry Form</a></li>
+                                    <li data-animation="fadeInUp" class="animate__animated hidden"><a href="{% url 'Gallery' %}">Gallery</a></li>
+                                    <li data-animation="fadeInUp" class="animate__animated hidden"><a href="{% url 'Admissions' %}">Admissions</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-2 col-lg-2 col-sm-6">
+                        <div class="footer-widget">
+                            <div class="f-widget-title">
+                                <h2 data-animation="fadeInUp" class="animate__animated hidden">Programs.</h2>
+                            </div>
+                            <div class="footer-link one">
+                                <ul class="list-unstyled">
+                                    <li data-animation="fadeInUp" class="animate__animated hidden"><a href="{% url 'Foundational' %}">Foundational</a></li>
+                                    <li data-animation="fadeInUp" class="animate__animated hidden"><a href="{% url 'Preparatory' %}">Preparatory</a></li>
+                                    <li data-animation="fadeInUp" class="animate__animated hidden"><a href="{% url 'MiddleSchool' %}">Middle School</a></li>
+                                    <li data-animation="fadeInUp" class="animate__animated hidden"><a href="{% url 'SecondarySchool' %}">Secondary School</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-sm-6">
+                        <div class="footer-widget">
+                            <div class="f-widget-title">
+                                <h2 data-animation="fadeInUp" class="animate__animated hidden">Get in touch.</h2>
+                            </div>
+                            <div class="contact-link">
+                                <ul class="list-unstyled">
+                                    <li data-animation="fadeInUp" class="animate__animated hidden">
+                                        <div class="text">
+                                            <i class="fa-solid fa-phone"></i>
+                                            <span><a href="tel:+918019920101">+91 80199 20101</a></span>
+                                        </div>
+                                    </li>
+                                    <li data-animation="fadeInUp" class="animate__animated hidden">
+                                        <div class="text">
+                                            <i class="fa-solid fa-envelope"></i>
+                                            <span><a href="mailto:admissions@gatikschool.com">admissions@gatikschool.com</a></span>
+                                        </div>
+                                    </li>
+                                    <li data-animation="fadeInUp" class="animate__animated hidden">
+                                        <div class="text">
+                                            <i class="fa-solid fa-map-marker-alt"></i>
+                                            <a href="#" target="_blank" rel="" title="Get Directions"><span>Sy No 59/C &amp; 717, H No 8-95/4</span><br/>
+                                            Devaryamjal Village, Thumkunta Municipality, Shamirpet Mandal, Medchal - Malkajgiri District, Hyderabad, Telangana - 500 078.</a>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copyright-wrap mt-4">
+            <div class="container">                
+                <span class="hr-line"></span>
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="copyright-logo"><img src="{% static 'web/images/logo.png' %}" alt="img"></div>
+                    </div>
+                    <div class="col-lg-6 text-right text-xl-right">
+                        Copyright &amp; ©2025, All Rights Reserved | Made with <i class="fa-solid fa-heart text-danger"></i> by <a href="http://docwebindia.com/" target="_blank" rel="noopener noreferrer" title="Doc Web India">Doc Web India</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a class="top-navigate"></a>
+
+    <div class="float-container">
+        <a href="{% url 'ContactUs' %}" class="side-icon"><i class="fa-solid fa-comments"></i></a>
+        <a href="tel:+918019920101" class="side-icon"><i class="fa-solid fa-phone"></i></a>
+        <a href="https://wa.me/918019920101" class="side-icon"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="{% static 'web/js/animation.js' %}"></script>
+    <script src="{% static 'web/js/custom.js' %}"></script>
+    {% if request.resolver_match.url_name == 'Gallery' %}
+    <script src="{% static 'web/js/pops.js' %}"></script>
+    {% endif %}
+</body>
+</html>

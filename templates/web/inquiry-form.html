@@ -1,0 +1,76 @@
+{% extends "layouts/web.html" %}
+{% load static %}
+{% block content %}
+
+    <section class="inner-hero inquiry">
+        <div class="hero-content">
+            <div class="container">
+                <div class="row">
+                    <h1>Gatik School - The Best CBSE School in Kompally</h1>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="{% url 'Welcome' %}"><i class="fa-solid fa-home"></i> Home</a></li>
+                            <li class="breadcrumb-item active">Inquiry Form</li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section reg-faqs">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <img data-animation="fadeInUp" class="animate__animated hidden" src="{% static 'web/images/inquiry-image.jpg' %}" alt="" title="" width="100%">
+                </div>
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div class="reg-form-wrapper">
+                        <div data-animation="fadeInUp" class="header animate__animated hidden text-center">
+                            <h2 class="heading">Inquire Now</h2>
+                        </div>
+                        <div class="form-area">
+                            <form method="POST" action="{% url 'InquiryForm' %}">
+                                {% csrf_token %}
+                                <div class="row">
+                                    <div data-animation="fadeInUp" class="form-group animate__animated hidden col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 mb-3">
+                                        <label for="name2">Student Name <span class="text-danger">*</span></label>
+                                        <input type="text" class="form-control" id="name2" name="name2" placeholder="Enter Student Name" required>
+                                    </div>
+                                    <div data-animation="fadeInUp" class="form-group animate__animated hidden col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 mb-3">
+                                        <label for="class">Class <span class="text-danger">*</span></label>
+                                        <input type="text" class="form-control" id="class" name="class" minlength="10" maxlength="10" placeholder="Enter Class" required>
+                                    </div>
+                                    <div data-animation="fadeInUp" class="form-group animate__animated hidden col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 mb-3">
+                                        <label for="name2">Father's Name <span class="text-danger">*</span></label>
+                                        <input type="text" class="form-control" id="name2" name="name2" placeholder="Enter Father's Name" required>
+                                    </div>
+                                    <div data-animation="fadeInUp" class="form-group animate__animated hidden col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 mb-3">
+                                        <label for="mobile">Contact Number <span class="text-danger">*</span></label>
+                                        <input type="text" class="form-control" id="mobile" name="mobile" placeholder="Enter Contact Number" required>
+                                    </div>
+                                    <div data-animation="fadeInUp" class="form-group animate__animated hidden col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 mb-3">
+                                        <label for="email">Email <span class="text-danger">*</span></label>
+                                        <input type="email" class="form-control" id="email" name="email" placeholder="Enter Email Address">
+                                    </div>
+                                    <div data-animation="fadeInUp" class="form-group animate__animated hidden col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 mb-3">
+                                        <label for="location">Your Location <span class="text-danger">*</span></label>
+                                        <input type="text" class="form-control" id="location" name="location" placeholder="Enter Your Location" required>
+                                    </div>
+                                    <div data-animation="fadeInUp" class="form-group animate__animated hidden col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 mb-5">
+                                        <label for="message">Message</label>
+                                        <textarea type="text" class="form-control" id="message" name="message" rows="5" placeholder="Write Your Message"></textarea>
+                                    </div>
+                                    <div data-animation="fadeInUp" class="form-group animate__animated hidden text-center col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 mb-3">
+                                        <button type="submit" id="submit" name="submit" class="btn btn-contact">Submit</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+{% endblock content %}

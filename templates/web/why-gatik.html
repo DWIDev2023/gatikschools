@@ -1,0 +1,121 @@
+{% extends "layouts/web.html" %}
+{% load static %}
+{% block content %}
+
+    <section class="hero-section">
+        <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <picture>
+                        <source srcset="{% static 'web/images/banners/why-gatik-school.jpg' %}" type="image/png"  media="(max-width: 600px)"> 
+                        <img src="{% static 'web/images/banners/why-gatik-school.jpg' %}" height="100%" width="100%" data-src="./images/banners/banner1.jpg" loading="lazy" alt="Best School in Hyderabad" title="Best School in Hyderabad" class="w-100">
+                    </picture>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section why-gatik">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div class="why-image mt-4">
+                        <img src="{% static 'web/images/why-gatik2.jpg' %}" alt="" title="" width="100%">
+                    </div>
+                </div>
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div class="why-content">
+                        <h2 data-animation="fadeInUp" class="title animate__animated hidden">The <span>Gatik Difference</span></h2>
+                        <p data-animation="fadeInUp" class="animate__animated hidden">We go beyond academics to form responsible, confident, and well-rounded individuals at Gatik School. We mix traditional values with the latest, activity-based education to make learning stress-free and engaging as a liberal CBSE school in Kompally, Hyderabad. Our holistic learning approach covers academics, sports, and arts, assuring that your child builds essential life skills with valuable knowledge through:</p>
+                        <ul class="list-unstyled px-3 mb-3">
+                            <li data-animation="fadeInUp" class="animate__animated hidden mb-2"><img class="pb-1" src="./images/list-point.png" alt="" title="" width="20"> Dedicated and experienced faculty</li>
+                            <li data-animation="fadeInUp" class="animate__animated hidden mb-2"><img class="pb-1" src="./images/list-point.png" alt="" title="" width="20"> International standards aligned with a future-focused curriculum</li>
+                            <li data-animation="fadeInUp" class="animate__animated hidden mb-2"><img class="pb-1" src="./images/list-point.png" alt="" title="" width="20"> Emphasis on leadership, life skills and innovation</li>
+                            <li data-animation="fadeInUp" class="animate__animated hidden mb-2"><img class="pb-1" src="./images/list-point.png" alt="" title="" width="20"> Engaging, safe, and inclusive learning environment</li>
+                            <li data-animation="fadeInUp" class="animate__animated hidden mb-2"><img class="pb-1" src="./images/list-point.png" alt="" title="" width="20"> Global academic and industry leaders with strong partnerships</li>
+                        </ul>
+                        <p data-animation="fadeInUp" class="animate__animated hidden">Gatik School enables children to attain their goals and to bloom as global citizens through structured programs, a fostering environment, and state-of-the-art facilities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section why-section">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-xl-3 col-lg-3 col-md-12 col-xs-12 col-sm-12 mb-3"></div>
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <h2>Why Choose Gatik School</h2>
+                    <p>At Gatik, holistic education goes beyond textbooks to foster every prospect of a child's development emotionally, intellectually, socially, and physically. With integrated programs, sustainability projects and activity-based learning, students engage in significant experiences that create creativity, critical thinking and confidence.</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-xl-3 col-lg-3 col-md-6 col-xs-12 col-sm-12 mb-3">
+                    <div class="why-card">
+                        <div class="card-content">
+                            <h3 data-animation="fadeInLeft" class="animate__animated hidden">Learning Environment</h3>
+                            <p data-animation="fadeInLeft" class="animate__animated hidden">The learning framework at Gatik School is planned to deliver creativity, collaboration and curiosity. With large classrooms, green outdoor areas and spacious activity zones, students go through education that is engaging and interactive.</p>
+                        </div>
+                        <div data-animation="fadeInLeft" class="icon animate__animated hidden">
+                            <i class="fa-solid fa-chalkboard-user"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-lg-3 col-md-6 col-xs-12 col-sm-12 mb-3">
+                    <div class="why-card">
+                        <div class="card-content">
+                            <h3 data-animation="fadeInUp" class="animate__animated hidden">Centres for Excellence</h3>
+                            <p data-animation="fadeInUp" class="animate__animated hidden">Our centres for excellence offer children opportunities to excel & explore in academics, sports, innovation and arts at Gatik School. These devoted spaces are enabled with expert guidance and modern facilities to develop creativity, collaboration and curiosity.</p>
+                        </div>
+                        <div data-animation="fadeInUp" class="icon animate__animated hidden">
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-lg-3 col-md-6 col-xs-12 col-sm-12 mb-3">
+                    <div class="why-card">
+                        <div class="card-content">
+                            <h3 data-animation="fadeInUp" class="animate__animated hidden">Sport &amp; Games</h3>
+                            <p data-animation="fadeInUp" class="animate__animated hidden">Games &amp; sports are an inbuilt part of holistic education, nurturing discipline, teamwork, and physical fitness at Gatik School. The large playgrounds and the modern sports facilities offer choices for children to engage in a broad scope of outdoor and indoor games.</p>
+                        </div>
+                        <div data-animation="fadeInUp" class="icon animate__animated hidden">
+                            <i class="fa-regular fa-futbol"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-lg-3 col-md-6 col-xs-12 col-sm-12 mb-3">
+                    <div class="why-card">
+                        <div class="card-content">
+                            <h3 data-animation="fadeInRight" class="animate__animated hidden">Performing Arts</h3>
+                            <p data-animation="fadeInRight" class="animate__animated hidden">The performing arts are a substantial part of education, offering children an environment to build confidence, talents & creativity. Children can also learn the values of collaboration, self-expression and discipline via dance, music, theatre and drama.</p>
+                        </div>
+                        <div data-animation="fadeInRight" class="icon animate__animated hidden">
+                            <i class="fa-solid fa-award"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section cta-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12">
+                    <div data-animation="fadeInLeft" class="cta-image animate__animated hidden">
+                        <img src="{% static 'web/images/cta-image.png' %}" alt="" title="" width="100%">
+                    </div>
+                </div>
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12">
+                    <div class="cta-content">
+                        <h2 data-animation="fadeInUp" class="animate__animated hidden">Admissions Open For 2026-27</h2>
+                        <a href="{% url 'InquiryForm' %}" data-animation="fadeInUp" class="btn btn-cta animate__animated hidden">Inquire Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+{% endblock content %}

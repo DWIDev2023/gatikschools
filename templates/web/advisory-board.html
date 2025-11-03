@@ -1,0 +1,40 @@
+{% extends "layouts/web.html" %}
+{% load static %}
+{% block content %}
+
+    <section class="inner-hero advisory">
+        <div class="hero-content">
+            <div class="container">
+                <div class="row">
+                    <h1>Gatik School - The Best CBSE School in Kompally</h1>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="{% url 'Welcome' %}"><i class="fa-solid fa-home"></i> Home</a></li>
+                            <li class="breadcrumb-item active">Advisory Board</li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section founder-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-3 col-lg-3 col-md-12 col-xs-12 col-sm-12 mb-3"></div>
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div class="founder-image two">
+                        <img src="{% static 'web/images/rahul-amin.png' %}" alt="" title="" width="100%">
+                    </div>
+                    <div class="founder-info">
+                        <h2 data-animation="fadeInUp" class="animate__animated hidden">Mr. Rahul Amin</h2>
+                        <h3 data-animation="fadeInUp" class="animate__animated hidden">Senior Manager People Partner<br/>Strategic HR Professional</h3>
+                        <p data-animation="fadeInUp" class="animate__animated hidden">Holding an MBA from SP Jain Centre of Management and a Bachelor's degree in Hotel Management, Rahul is a seasoned HR professional with 20+ years of experience spanning IT, ITES, Hospitality and Manufacturing sectors. Renowned for his unwavering focus, boundless energy and positive outlook, he has a wealth of industry experience in the education industry.</p>
+                        <p data-animation="fadeInUp" class="animate__animated hidden">His goal is to establish best practices from the corporate world in educational institutions, making them rewarding and attractive career avenues for leading talents. Rahul is dedicated to bridging the gap between industry requirements and academics. He aims to empower students with vital skills, setting them up to face real-world problems with competence and confidence through this association.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+{% endblock content %}

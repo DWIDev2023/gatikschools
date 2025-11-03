@@ -1,0 +1,228 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Doc Web India" />
+        <title>{% block title %}{% endblock %}</title>
+        
+        <link rel="shortcut icon" href="{% static 'back/images/favicon.png' %}">
+
+        <link href="{% static 'back/css/bootstrap.min.css' %}" id="bootstrap-style" rel="stylesheet" type="text/css" />
+        <link href="{% static 'back/css/dropify.css' %}" rel="stylesheet" type="text/css" />
+        <link href="{% static 'back/css/icons.min.css' %}" rel="stylesheet" type="text/css" />
+        <link href="{% static 'back/css/app.min.css' %}" id="app-style" rel="stylesheet" type="text/css" />
+    </head>
+    <body data-sidebar="dark" data-layout-mode="light">
+        <div id="layout-wrapper">
+            <header id="page-topbar">
+                <div class="navbar-header">
+                    <div class="d-flex">
+                        <div class="navbar-brand-box">
+                            <a href="{% url 'ManagerDashboard' %}" class="logo logo-dark">
+                                <span class="logo-sm">
+                                    <img src="{% static 'back/images/logo-sm.png' %}" alt="" height="22">
+                                </span>
+                                <span class="logo-lg">
+                                    <img src="{% static 'back/images/logo.png' %}" alt="" height="60">
+                                </span>
+                            </a>
+                            <a href="{% url 'ManagerDashboard' %}" class="logo logo-light">
+                                <span class="logo-sm">
+                                    <img src="{% static 'back/images/logo-sm-white.png' %}" alt="" height="22">
+                                </span>
+                                <span class="logo-lg">
+                                    <img src="{% static 'back/images/logo-white.png' %}" alt="" height="60">
+                                </span>
+                            </a>
+                        </div>
+                        <button type="button" class="btn btn-sm px-3 font-size-16 header-item waves-effect" id="vertical-menu-btn">
+                            <i class="fa fa-fw fa-bars"></i>
+                        </button>
+                    </div>
+
+                    <div class="d-flex">
+                        <div class="dropdown d-none d-lg-inline-block ms-1">
+                            <button type="button" class="btn header-item noti-icon waves-effect" data-bs-toggle="fullscreen">
+                                <i class="bx bx-fullscreen"></i>
+                            </button>
+                        </div>
+
+                        <div class="dropdown d-inline-block">
+                            <button type="button" class="btn header-item waves-effect" id="page-header-user-dropdown"
+                            data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                <img class="rounded-circle header-profile-user" src="{% static 'back/images/avatar.jpg' %}" alt="Header Avatar">
+                                <span class="d-none d-xl-inline-block ms-1" key="t-henry">{{ user.first_name }} {{ user.last_name }}</span>
+                                <i class="mdi mdi-chevron-down d-none d-xl-inline-block"></i>
+                            </button>
+                            <div class="dropdown-menu dropdown-menu-end">
+                                <a class="dropdown-item" href="{% url 'ManagerProfile' %}"><i class="bx bx-user font-size-16 align-middle me-1"></i> <span key="t-profile">Profile</span></a>
+                                <a class="dropdown-item" href="{% url 'ManagerSecurity' %}"><i class="bx bx-shield font-size-16 align-middle me-1"></i> <span key="t-security">Security</span></a>
+                                <a class="dropdown-item text-danger" href="{% url 'SignOut' %}"><i class="bx bx-power-off font-size-16 align-middle me-1 text-danger"></i> <span key="t-logout">Sign Out</span></a>
+                            </div>
+                        </div>
+
+                        <div class="dropdown d-inline-block">
+                            <button type="button" class="btn header-item noti-icon right-bar-toggle waves-effect">
+                                <i class="bx bx-cog bx-spin"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="vertical-menu">
+                <div data-simplebar class="h-100">
+                    <div id="sidebar-menu">
+                        <ul class="metismenu list-unstyled" id="side-menu">
+                            <li>
+                                <a href="{% url 'ManagerDashboard' %}">
+                                    <i class="bx bx-home-circle"></i>
+                                    <span key="t-dashboards">Dashboards</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript: void(0);" class="has-arrow waves-effect">
+                                    <i class="bx bx-layout"></i>
+                                    <span key="t-layouts">Blogs</span>
+                                </a>
+                                <ul class="sub-menu" aria-expanded="false">
+                                    <li><a href="{% url 'ManagerBlogs' %}" key="t-all-blogs">All Blogs</a></li>
+                                    <li><a href="{% url 'ManagerWriteBlog' %}" key="t-write-new-blog">Write New Blog</a></li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <i class="bx bx-briefcase-alt-2"></i>
+                                    <span key="t-meta-tags">Meta Tags</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <i class="bx bx-detail"></i>
+                                    <span key="t-pages">Pages</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <i class="bx bx-aperture"></i>
+                                    <span key="t-inquiry">Inquiry</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="{% url 'SignOut' %}">
+                                    <i class="bx bx-power-off"></i>
+                                    <span key="t-sign-out">Sign Out</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="main-content">
+                <div class="page-content">
+                    <div class="container-fluid">
+                        {% block content %}
+                        
+                        {% endblock %}
+                    </div>
+                </div>
+            </div>
+
+            <footer class="footer">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-sm-6">
+                            <script>document.write(new Date().getFullYear())</script> © All Rights Reserved.
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="text-sm-end d-none d-sm-block">
+                                Made with <i class="bx bx-heart text-danger"></i> by Doc Web India.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+
+        <div class="right-bar">
+            <div data-simplebar class="h-100">
+                <div class="rightbar-title d-flex align-items-center px-3 py-4">
+                    <h5 class="m-0 me-2">Settings</h5>
+                    <a href="javascript:void(0);" class="right-bar-toggle ms-auto">
+                        <i class="mdi mdi-close noti-icon"></i>
+                    </a>
+                </div>
+                <hr class="mt-0" />
+                <h6 class="text-center mb-0">Choose Layouts</h6>
+                <div class="p-4">
+                    <div class="mb-2">
+                        <img src="{% static 'back/images/layouts/layout-1.jpg' %}" class="img-thumbnail" alt="layout images">
+                    </div>
+                    <div class="form-check form-switch mb-3">
+                        <input class="form-check-input theme-choice" type="checkbox" id="light-mode-switch" checked>
+                        <label class="form-check-label" for="light-mode-switch">Light Mode</label>
+                    </div>
+    
+                    <div class="mb-2">
+                        <img src="{% static 'back/images/layouts/layout-2.jpg' %}" class="img-thumbnail" alt="layout images">
+                    </div>
+                    <div class="form-check form-switch mb-3">
+                        <input class="form-check-input theme-choice" type="checkbox" id="dark-mode-switch">
+                        <label class="form-check-label" for="dark-mode-switch">Dark Mode</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+        <div class="rightbar-overlay"></div>
+
+        <script src="{% static 'back/libs/jquery/jquery.min.js' %}"></script>
+        <script src="{% static 'back/libs/bootstrap/js/bootstrap.bundle.min.js' %}"></script>
+        <script src="{% static 'back/libs/metismenu/metisMenu.min.js' %}"></script>
+        <script src="{% static 'back/libs/simplebar/simplebar.min.js' %}"></script>
+        <script src="{% static 'back/libs/node-waves/waves.min.js' %}"></script>
+        <script src="{% static 'back/js/dropify.min.js' %}"></script>
+        <script src="{% static 'back/js/app.js' %}"></script>
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+        <script>
+            {% if messages %}
+                {% for message in messages %}
+                    {% if message.tags == 'success'%}
+                    Swal.fire({
+                        title: "Successfull!",
+                        text: "{{ message|escapejs }}",
+                        icon: "success"
+                    });
+                    {% elif message.tags == 'message' %}
+                    Swal.fire({
+                        title: "Message!",
+                        text: "{{ message|escapejs }}",
+                        icon: "success"
+                    });
+                    {% elif message.tags == 'error' %}
+                    Swal.fire({
+                        title: "Error!",
+                        text: "{{ message|escapejs }}",
+                        icon: "error"
+                    });
+                    {% elif message.tags == 'info' %}
+                    Swal.fire({
+                        title: "Information!",
+                        text: "{{ message|escapejs }}",
+                        icon: "success"
+                    });
+                    {% elif message.tags == 'warning' %}
+                    Swal.fire({
+                        title: "Error!",
+                        text: "{{ message|escapejs }}",
+                        icon: "warning"
+                    });
+                    {% endif %}
+                {% endfor %}
+            {% endif %}
+        </script>
+    </body>
+</html>

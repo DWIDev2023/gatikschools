@@ -1,0 +1,132 @@
+{% extends "layouts/web.html" %}
+{% load static %}
+{% block content %}
+
+    <section class="inner-hero admissions">
+        <div class="hero-content">
+            <div class="container">
+                <div class="row">
+                    <h1>Admissions Open — For Future-Ready Learners.</h1>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="{% url 'Welcome' %}"><i class="fa-solid fa-home"></i> Home</a></li>
+                            <li class="breadcrumb-item active">Admissions</li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section about-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div class="about-content">
+                        <h2 data-animation="fadeInUp" class="title animate__animated hidden">Admissions at <span>Gatik School</span></h2>
+                        <p data-animation="fadeInUp" class="animate__animated hidden">To ensure an honourable experience across the admissions procedures at Gatik, we recommend that all potential parents please fill out the Enquiry Form and arrange for an appointment with our Admissions team by writing admissions@gatikschool.com before visiting the school.</p>
+                        <p data-animation="fadeInUp" class="animate__animated hidden">Selecting the right school for your child is one of the most essential decisions you will make. We aim to make the shift simple and help every step of the way at Gatik. Gatik serves applicants around the globe and understands the requirements to adapt to the unique challenges.</p>
+                        <p data-animation="fadeInUp" class="animate__animated hidden">Selecting the right school for your child is one of the most essential decisions you will make. We aim to make the shift simple and help every step of the way at Gatik. Gatik serves applicants around the globe and understands the requirements to adapt to the unique challenges.</p>
+                    </div>
+                </div>
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div data-animation="fadeInUp" class="about-image animate__animated hidden">
+                        <img src="{% static 'web/images/admission-image.png' %}" alt="" title="" width="100%">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section reg-faqs">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <img data-animation="fadeInUp" class="animate__animated hidden" src="{% static 'web/images/inquiry-image.jpg' %}" alt="" title="" width="100%">
+                </div>
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div class="reg-form-wrapper">
+                        <div data-animation="fadeInUp" class="header animate__animated hidden text-center">
+                            <h2 class="heading">Inquire Now</h2>
+                        </div>
+                        <div class="form-area">
+                            <form method="POST" action="{% url 'InquiryForm' %}">
+                                {% csrf_token %}
+                                <div class="row">
+                                    <div data-animation="fadeInUp" class="form-group animate__animated hidden col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 mb-3">
+                                        <label for="name2">Student Name <span class="text-danger">*</span></label>
+                                        <input type="text" class="form-control" id="name2" name="name2" placeholder="Enter Student Name" required>
+                                    </div>
+                                    <div data-animation="fadeInUp" class="form-group animate__animated hidden col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 mb-3">
+                                        <label for="class">Class <span class="text-danger">*</span></label>
+                                        <input type="text" class="form-control" id="class" name="class" minlength="10" maxlength="10" placeholder="Enter Class" required>
+                                    </div>
+                                    <div data-animation="fadeInUp" class="form-group animate__animated hidden col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 mb-3">
+                                        <label for="name2">Father's Name <span class="text-danger">*</span></label>
+                                        <input type="text" class="form-control" id="name2" name="name2" placeholder="Enter Father's Name" required>
+                                    </div>
+                                    <div data-animation="fadeInUp" class="form-group animate__animated hidden col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 mb-3">
+                                        <label for="mobile">Contact Number <span class="text-danger">*</span></label>
+                                        <input type="text" class="form-control" id="mobile" name="mobile" placeholder="Enter Contact Number" required>
+                                    </div>
+                                    <div data-animation="fadeInUp" class="form-group animate__animated hidden col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 mb-3">
+                                        <label for="email">Email <span class="text-danger">*</span></label>
+                                        <input type="email" class="form-control" id="email" name="email" placeholder="Enter Email Address">
+                                    </div>
+                                    <div data-animation="fadeInUp" class="form-group animate__animated hidden col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 mb-3">
+                                        <label for="location">Your Location <span class="text-danger">*</span></label>
+                                        <input type="text" class="form-control" id="location" name="location" placeholder="Enter Your Location" required>
+                                    </div>
+                                    <div data-animation="fadeInUp" class="form-group animate__animated hidden col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 mb-5">
+                                        <label for="message">Message</label>
+                                        <textarea type="text" class="form-control" id="message" name="message" rows="5" placeholder="Write Your Message"></textarea>
+                                    </div>
+                                    <div data-animation="fadeInUp" class="form-group animate__animated hidden text-center col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 mb-3">
+                                        <button type="submit" id="submit" name="submit" class="btn btn-contact">Submit</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section faq-section">
+        <div class="container">
+            <h2 class="title">FAQs</h2>
+            <div class="row">
+                <div class="col-xl-12 col-lg-12 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div class="faq-wrapper">
+                        <div data-animation="fadeInUp" class="animate__animated hidden">
+                            <h3>Why is Gatik different from other schools in Kompally?</h3>
+                            <p>We mingle modern teaching methods with traditional values, providing activity-based learning, centres of excellence and sports to ensure the all-round growth of a child.</p>
+                            <span class="hr-line"></span>
+                        </div>
+                        <div data-animation="fadeInUp" class="animate__animated hidden">
+                            <h3>What curriculum does Gatik follow?</h3>
+                            <p>We follow the CBSE curriculum with activity-based learning and integrated programs that encourage holistic learning.</p>
+                            <span class="hr-line"></span>
+                        </div>
+                        <div data-animation="fadeInUp" class="animate__animated hidden">
+                            <h3>What extracurriculars does the school offer?</h3>
+                            <p>We encourage our students to participate in extracurricular activities, performing arts, sports, community service, and visual arts at Gatik School.</p>
+                            <span class="hr-line"></span>
+                        </div>
+                        <div data-animation="fadeInUp" class="animate__animated hidden">
+                            <h3>What transport facilities does the Gatik school have?</h3>
+                            <p>We offer reliable and safe transport services covering the main routes throughout Kompally.</p>
+                            <span class="hr-line"></span>
+                        </div>
+                        <div data-animation="fadeInUp" class="animate__animated hidden">
+                            <h3>How does Gatik School support holistic learning?</h3>
+                            <p>Gatik builds emotional, intellectual, social and physical development through project-based learning, sports, creativity and integrated programs.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+{% endblock content %}

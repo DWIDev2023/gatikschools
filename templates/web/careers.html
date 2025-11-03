@@ -1,0 +1,80 @@
+{% extends "layouts/web.html" %}
+{% load static %}
+{% block content %}
+
+    <section class="inner-hero careers">
+        <div class="hero-content">
+            <div class="container">
+                <div class="row">
+                    <h1>Teach. Lead. Inspire. Grow</h1>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="{% url 'Welcome' %}"><i class="fa-solid fa-home"></i> Home</a></li>
+                            <li class="breadcrumb-item active">Careers at Gatik</li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section career-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div class="career-content">
+                        <h2 data-animation="fadeInUp" class="title animate__animated hidden">Career at <span>Gatik School</span></h2>
+                        <p data-animation="fadeInUp" class="animate__animated hidden">Gatik is an international CBSE school located in Kompally, Hyderabad, Telangana, where students study the CBSE curricula, and English is the medium of instruction. Working at Gatik School will offer you a wonderful opportunity to impact the lives of students from diverse backgrounds.</p>
+                        <p data-animation="fadeInUp" class="animate__animated hidden">Thank you for your interest in a career at Gatik School.</p>
+                    </div>
+                </div>
+                <div class="col-xl-6 col-lg-6 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div data-animation="fadeInUp" class="career-image animate__animated hidden">
+                        <img src="{% static 'web/images/career-image.png' %}" alt="" title="" width="100%">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section opening-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-12 col-lg-12 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <h2 data-animation="fadeInUp" class="title animate__animated hidden">Current <span>Openings</span></h2>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-xl-4 col-lg-4 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div data-animation="fadeInUp" class="opening-card animate__animated hidden">
+                        <h3>Lorem ipsum dolor sit</h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eveniet, doloribus vitae laboriosam consequatur, excepturi alias enim distinctio nisi necessitatibus labore explicabo similique earum eligendi facilis ex cupiditate beatae? Dolor, alias.</p>
+                        <div class="text-center mt-4">
+                            <a href="" data-animation="fadeInUp" class="more-link animate__animated hidden animate__fadeInUp visible">Apply now <i class="fa-solid fa-angle-double-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-lg-4 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div data-animation="fadeInUp" class="opening-card animate__animated hidden">
+                        <h3>Lorem ipsum dolor sit</h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eveniet, doloribus vitae laboriosam consequatur, excepturi alias enim distinctio nisi necessitatibus labore explicabo similique earum eligendi facilis ex cupiditate beatae? Dolor, alias.</p>
+                        <div class="text-center mt-4">
+                            <a href="" data-animation="fadeInUp" class="more-link animate__animated hidden animate__fadeInUp visible">Apply now <i class="fa-solid fa-angle-double-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-lg-4 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div data-animation="fadeInUp" class="opening-card animate__animated hidden">
+                        <h3>Lorem ipsum dolor sit</h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eveniet, doloribus vitae laboriosam consequatur, excepturi alias enim distinctio nisi necessitatibus labore explicabo similique earum eligendi facilis ex cupiditate beatae? Dolor, alias.</p>
+                        <div class="text-center mt-4">
+                            <a href="" data-animation="fadeInUp" class="more-link animate__animated hidden animate__fadeInUp visible">Apply now <i class="fa-solid fa-angle-double-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+{% endblock content %}

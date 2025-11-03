@@ -1,0 +1,49 @@
+{% extends "layouts/web.html" %}
+{% load static %}
+{% block content %}
+
+    <section class="inner-hero album">
+        <div class="hero-content">
+            <div class="container">
+                <div class="row">
+                    <h1>Explore the vibrant life and voices of Gatik.</h1>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="{% url 'Welcome' %}"><i class="fa-solid fa-home"></i> Home</a></li>
+                            <li class="breadcrumb-item active">Gallery</li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-section gallery-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-4 col-lg-4 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div data-animation="fadeInLeft" class="magnific-img animate__animated hidden">
+                        <a class="image-popup-vertical-fit" href="{% static 'web/images/gallery/image1.jpg' %}" title="9.jpg">
+                            <img src="{% static 'web/images/gallery/image1.jpg' %}" alt="" title="" width="100%"/>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-lg-4 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div data-animation="fadeInUp" class="magnific-img animate__animated hidden">
+                        <a class="image-popup-vertical-fit" href="{% static 'web/images/gallery/image2.jpg' %}" title="9.jpg">
+                            <img src="{% static 'web/images/gallery/image2.jpg' %}" alt="" title="" width="100%"/>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-lg-4 col-md-12 col-xs-12 col-sm-12 mb-3">
+                    <div data-animation="fadeInRight" class="magnific-img animate__animated hidden">
+                        <a class="image-popup-vertical-fit" href="{% static 'web/images/gallery/image3.jpg' %}" title="9.jpg">
+                            <img src="{% static 'web/images/gallery/image3.jpg' %}" alt="" title="" width="100%"/>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+{% endblock content %}

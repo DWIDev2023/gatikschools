@@ -1,0 +1,58 @@
+{% extends "layouts/web.html" %}
+{% load static %}
+{% block content %}
+
+            <section class="inner-hero blog1">
+                <div class="hero-content">
+                    <div class="container">
+                        <div class="row">
+                            <nav aria-label="breadcrumb">
+                                <ol class="breadcrumb">
+                                    <li class="breadcrumb-item"><a href="{% url 'Welcome' %}"><i class="fa-solid fa-home"></i> Home</a></li>
+                                    <li class="breadcrumb-item"><a href="{% url 'AllBlogs' %}">Our Blogs</a></li>
+                                    <li class="breadcrumb-item active">{{ blog.title }}</li>
+                                </ol>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="core-section intro-section">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xl-9 col-lg-9 col-md-12 col-xs-12 col-sm-12 mb-3">
+                            <div class="intro-content">
+                                {{ blog.body|safe }}
+                            </div>
+                        </div>
+                        <div class="col-xl-3 col-lg-3 col-md-12 col-xs-12 col-sm-12 mb-3">
+                            <div class="share-card">
+                                <div class="share-list">
+                                    <h2 data-animation="fadeInUp" class="animate__animated hidden">Share On:</h2>
+                                    <ul class="list-unstyled">
+                                        <li data-animation="fadeInUp" class="animate__animated hidden"><a href="#" target="_blank" rel="" title="Share on Facebook"><i class="fa-brands fa-facebook"></i></a></li>
+                                        <li data-animation="fadeInUp" class="animate__animated hidden"><a href="#" target="_blank" rel="" title="Share on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="blog-lists">
+                                <h2 data-animation="fadeInUp" class="animate__animated hidden mb-4">Latest Blogs</h2>
+                                {% for blog in lblogs %}
+                                <div data-animation="fadeInLeft" class="event-card animate__animated hidden mb-3" data-delay="250">
+                                    <a href="{% url 'BlogDetails' blog.slug %}">
+                                        <div class="event-content two">
+                                            <img class="mb-3" src="/media/{{ blog.thumbnail_image }}" alt="" title="" width="100%">
+                                            <h3>{{ blog.title }}</h3>
+                                        </div>
+                                    </a>
+                                </div>
+                                {% endfor %}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+{% endblock content %}
